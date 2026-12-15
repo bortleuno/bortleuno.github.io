@@ -393,6 +393,19 @@ th[aria-sort="descending"] .orden::after { content: "↓"; opacity: 1; }
 .astro-boton img.sin-foto { object-fit: contain; padding: 12px; }
 @media print { .astro { display: none; } }
 
+/* ---------- Suscripción a la newsletter ---------- */
+.suscripcion { padding: 2.5rem 0; background: var(--noche-honda); border-top: 1px solid var(--linea); }
+body.inicio .suscripcion { display: none; }
+.suscribe {
+  display: flex; align-items: center; gap: 1.5rem; justify-content: space-between;
+  border: 1px solid var(--oro); padding: 1.5rem 1.75rem; background: var(--noche);
+}
+.suscribe .suscribe-t { margin: 0 0 0.4rem; font-size: 1.3rem; }
+.suscribe p { margin: 0; max-width: 38rem; }
+.suscribe .boton { white-space: nowrap; }
+@media (max-width: 52rem) { .suscribe { flex-direction: column; align-items: flex-start; } }
+@media print { .suscripcion, .suscribe { display: none; } }
+
 /* ---------- Noticias (solo esta sección): muestra B «Revista clara» ---------- */
 body.noticias main { background: #F4F1EA; color: #14223C; }
 body.noticias .pie { margin-top: 0; }
