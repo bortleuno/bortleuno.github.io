@@ -12,6 +12,7 @@
     [/eclipse/, "Guía del eclipse de 2027. Nunca mires al Sol sin filtro homologado."],
     [/prismaticos/, "Guía para observar con prismáticos. No hace falta telescopio para empezar."],
     [/empezar-catalogo/, "Guía para empezar con los objetos Messier, paso a paso."],
+    [/noticias/, "Esta es la agenda del cielo y del espacio. Las fechas de lanzamientos pueden cambiar: mira la fuente de cada una."],
     [/sobre/, "Aquí te contamos quiénes somos y de dónde salen los datos."],
     [/aviso-legal/, "Privacidad y cookies. Este sitio no usa cookies."]
   ];
