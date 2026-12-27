@@ -484,3 +484,5 @@ h3.proximos { margin-top: 2.2rem; }
 .duo .suscribe { flex-direction: column; align-items: flex-start; }
 .duo .suscribe .boton { margin-top: auto; }
 @media (max-width: 52rem) { .duo, .libros { grid-template-columns: minmax(0, 1fr); } .duo .suscribe .boton { white-space: normal; } }
+.afiliado { font-size: 0.85rem; color: var(--suave); margin-top: 0.8rem; }
+.articulo .estrecho .botones { margin-bottom: 1.4rem; }
