@@ -460,3 +460,27 @@ body.noticias .sigue { border-top-color: #D9D3C4; }
   .nt-dia { font-size: 1.3rem; }
   .nt-cuerpo { padding: 0.8rem 0.9rem; }
 }
+
+/* ---------- Portada: libros, eclipse y gratis ---------- */
+.seccion[id] { scroll-margin-top: 1rem; }
+.pareja { display: flex; justify-content: center; align-items: center; }
+.pareja img { width: 46%; max-width: 15rem; border: 1px solid var(--oro); box-shadow: 0 1.4rem 3rem rgba(0,0,0,.7); }
+.pareja img:first-child { transform: rotate(-4deg); position: relative; z-index: 1; margin-right: -2%; }
+.pareja img:last-child { transform: rotate(4deg); }
+.libros { list-style: none; margin: 1.5rem 0 0; padding: 0; display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fill, minmax(15rem, 19rem)); }
+.articulo .libros { padding: 0; }
+.libro-card { display: flex; flex-direction: column; background: var(--noche); border: 1px solid var(--linea); padding: 1.25rem; }
+.libro-card img { display: block; width: 11rem; height: auto; margin: 0 auto 1rem; border: 1px solid var(--linea); }
+.libro-card h3 { margin: 0 0 0.5rem; }
+.libro-card h3 a { color: inherit; text-decoration: none; }
+.libro-card p { color: var(--suave); font-size: 1rem; }
+.libro-card .num { font-family: var(--datos); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--oro); margin-bottom: 0.4rem; }
+.libro-card .boton { margin-top: auto; text-align: center; }
+h3.proximos { margin-top: 2.2rem; }
+.tarjeta p.h3 { font-family: var(--titulo); font-weight: 600; color: var(--oro); line-height: 1.3; }
+.eclipse { border: 1px solid var(--oro); border-left: 6px solid var(--oro); background: var(--noche-honda); padding: 1.75rem; }
+.eclipse h2 { margin-top: 0; }
+.duo { display: grid; gap: 1.25rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.duo .suscribe { flex-direction: column; align-items: flex-start; }
+.duo .suscribe .boton { margin-top: auto; }
+@media (max-width: 52rem) { .duo, .libros { grid-template-columns: minmax(0, 1fr); } .duo .suscribe .boton { white-space: normal; } }

@@ -37,58 +37,77 @@
   <div class="contenedor">
     <div>
       <p class="sobretitulo">Astronomía amateur en español</p>
-      <h1>Un cuaderno para cada noche de cielo</h1>
-      <p class="entradilla">Cuadernos de observación y guías claras para quien empieza a mirar el cielo con sus ojos, unos prismáticos o un telescopio pequeño.</p>
+      <h1>Sal a mirar el cielo de 2027</h1>
+      <p class="entradilla">Libros para apuntar lo que ves, guías claras y la agenda del cielo desde España, a simple vista, con prismáticos o con un telescopio pequeño.</p>
       <div class="botones">
-        <a class="boton lleno" href="cuadernos.html">Ver cuadernos</a>
-        <a class="boton" href="catalogo-messier.html">Catálogo Messier</a>
+        <a class="boton lleno" href="#libros">Libros</a>
+        <a class="boton" href="#guias">Guías</a>
+        <a class="boton" href="noticias.html">Noticias</a>
+        <a class="boton" href="#gratis">PDF gratis de enero</a>
       </div>
     </div>
-    <figure class="composicion">
-      <div class="lamina">
-        <img class="carta" src="img/carta-celeste.svg" alt="" width="500" height="500">
-        <img class="libro" src="img/portada-messier-peq.jpg" srcset="img/portada-messier-peq.jpg 373w, img/portada-messier.jpg 667w" sizes="(max-width: 52rem) 46vw, 15rem" width="373" height="560"
-             alt="Cubierta del cuaderno «Registro del Catálogo Messier»: carta celeste dorada sobre fondo azul noche.">
-      </div>
-      <figcaption class="coordenadas">M31 · Galaxia de Andrómeda · AR 00h 42m · Dec +41° 16′ · mag. 3,4</figcaption>
-    </figure>
+    <div class="pareja">
+      <img src="img/portada-agenda.jpg" width="400" height="600" alt="">
+      <img src="img/portada-messier-peq.jpg" width="373" height="560" alt="">
+    </div>
   </div>
 </section>
 
-<section class="seccion banda" aria-labelledby="t-cuadernos">
+<section class="seccion banda" id="libros" aria-labelledby="t-cuadernos">
   <div class="contenedor">
-    <h2 id="t-cuadernos">Cuadernos</h2>
-    <p class="suave">Ya a la venta: el Registro del Catálogo Messier.</p>
-    <ul class="rejilla franja">
-      <li class="tarjeta">
+    <h2 id="t-cuadernos">Nuestros libros</h2>
+    <ul class="libros">
+      <li class="libro-card">
+        <img src="img/portada-agenda.jpg" width="400" height="600" loading="lazy" alt="Cubierta de «Agenda Astronómica 2027 para España», de Bortle Uno.">
+        <p class="num">Agenda · 2027</p>
+        <h3><a href="agenda-2027.html">Agenda Astronómica 2027 para España</a></h3>
+        <p>El cielo del año mes a mes y semana a semana, con el eclipse total del 2 de agosto.</p>
+        <a class="boton lleno" href="https://www.amazon.es/dp/B0HX4B383T" rel="noopener">Comprar en Amazon</a>
+      </li>
+      <li class="libro-card">
+        <img src="img/portada-messier-peq.jpg" width="373" height="560" loading="lazy" alt="Cubierta del «Registro del Catálogo Messier», de Bortle Uno.">
         <p class="num">N.º 01 · Cielo profundo</p>
         <h3><a href="cuaderno-messier.html">Registro del Catálogo Messier</a></h3>
         <p>Los 110 objetos, con ficha de datos, boceto al ocular y guía práctica.</p>
-        <p class="estado"><a href="https://www.amazon.es/dp/B0HW273M4L" rel="noopener">A la venta en Amazon</a></p>
+        <a class="boton lleno" href="https://www.amazon.es/dp/B0HW273M4L" rel="noopener">Comprar en Amazon</a>
       </li>
+    </ul>
+    <h3 class="proximos">En preparación</h3>
+    <ul class="rejilla franja">
       <li class="tarjeta">
         <p class="num">N.º 02 · Sol</p>
-        <h3>Cuaderno del Eclipse Total</h3>
+        <p class="h3">Cuaderno del Eclipse Total</p>
         <p>Guía y diario del 2 de agosto de 2027 desde España.</p>
-        <p class="estado">En preparación</p>
       </li>
       <li class="tarjeta">
         <p class="num">N.º 03 · Prismáticos</p>
-        <h3>Bitácora de Observación con Prismáticos</h3>
+        <p class="h3">Bitácora de Observación con Prismáticos</p>
         <p>Guía práctica y fichas de registro para el cielo nocturno.</p>
-        <p class="estado">En preparación</p>
       </li>
       <li class="tarjeta">
         <p class="num">N.º 04 · Luna</p>
-        <h3>Cuaderno de Observación Lunar</h3>
+        <p class="h3">Cuaderno de Observación Lunar</p>
         <p>La Luna noche a noche, con fichas de registro.</p>
-        <p class="estado">En preparación</p>
       </li>
     </ul>
   </div>
 </section>
 
-<section class="seccion" aria-labelledby="t-guias">
+<section class="seccion" aria-labelledby="t-eclipse">
+  <div class="contenedor">
+    <div class="eclipse">
+      <p class="sobretitulo">Lunes 2 de agosto de 2027</p>
+      <h2 id="t-eclipse">Eclipse total de Sol en España</h2>
+      <p>Según el IGN, se verá total en casi toda la provincia de Cádiz, gran parte de la de Málaga, las zonas más meridionales de Granada y Almería, Ceuta y Melilla. Fuera de esa franja se verá parcial.</p>
+      <p><strong>No mires al Sol sin protección homologada (ISO 12312-2).</strong> La única excepción es la totalidad, dentro de la franja.</p>
+      <div class="botones">
+        <a class="boton lleno" href="guias/eclipse-total-2027-espana.html">Dónde verlo y cómo mirarlo</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="guias" aria-labelledby="t-guias">
   <div class="contenedor">
     <h2 id="t-guias">Guías para empezar</h2>
     <ul class="rejilla franja">
@@ -141,8 +160,8 @@
   </div>
 </section>
 
-<section class="seccion" aria-label="Imprimible del mes">
-  <div class="contenedor">
+<section class="seccion" id="gratis" aria-label="Imprimible del mes y newsletter">
+  <div class="contenedor duo">
 <div class="suscribe">
   <div>
     <h2 class="suscribe-t">El cielo de enero, para imprimir</h2>
@@ -150,11 +169,6 @@
   </div>
   <a class="boton lleno" href="descargas/cielo-enero-2027.pdf" download>Descargar el PDF gratis</a>
 </div>
-  </div>
-</section>
-
-<section class="seccion" aria-label="Newsletter">
-  <div class="contenedor">
 <div class="suscribe">
   <div>
     <h2 class="suscribe-t">Suscríbete a la newsletter de Bortle Uno</h2>
