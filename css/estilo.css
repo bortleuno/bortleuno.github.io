@@ -486,3 +486,9 @@ h3.proximos { margin-top: 2.2rem; }
 @media (max-width: 52rem) { .duo, .libros { grid-template-columns: minmax(0, 1fr); } .duo .suscribe .boton { white-space: normal; } }
 .afiliado { font-size: 0.85rem; color: var(--suave); margin-top: 0.8rem; }
 .articulo .estrecho .botones { margin-bottom: 1.4rem; }
+.disenos { list-style: none; padding: 0; margin: 1.5rem 0; display: grid; gap: 1rem; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.articulo .disenos { padding: 0; }
+.diseno img { display: block; width: 100%; height: auto; border: 1px solid var(--linea); }
+.diseno .h3 { font-size: 1rem; margin: 0.7rem 0 0.3rem; color: var(--oro); }
+.diseno p { font-size: 0.95rem; color: var(--suave); margin: 0; }
+@media (max-width: 52rem) { .disenos { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

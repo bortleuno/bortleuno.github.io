@@ -6,6 +6,7 @@
   var paginas = [
     [/catalogo-messier/, "Estás en el catálogo Messier. Busca por número o filtra por tipo y estación."],
     [/regal/, "Ideas para regalar. Recuerda: al Sol, nunca sin protección."],
+    [/merch/, "Aquí están los diseños de Bortle Uno. La tienda todavía no está abierta."],
     [/material/, "Aquí tienes en qué fijarte para elegir prismáticos y gafas de eclipse."],
     [/agenda-2027/, "Esta es la ficha de la Agenda 2027. Ya está a la venta en Amazon."],
     [/cuaderno-messier/, "Esta es la ficha del cuaderno Messier. Ya está a la venta en Amazon."],
