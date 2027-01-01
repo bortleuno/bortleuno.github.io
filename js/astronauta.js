@@ -40,7 +40,7 @@
   var bocadillo = caja.querySelector(".astro-bocadillo");
   var boton = caja.querySelector("button");
   function abrir(si) { bocadillo.hidden = !si; boton.setAttribute("aria-expanded", si); }
-  abrir(window.matchMedia("(min-width: 900px)").matches);
+  abrir(false);
   boton.addEventListener("click", function () { abrir(bocadillo.hidden); });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") abrir(false); });
   document.body.appendChild(caja);

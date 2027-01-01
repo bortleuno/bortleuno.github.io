@@ -7,7 +7,7 @@
 <title>Bortle Uno — cuadernos y guías para mirar el cielo</title>
 <meta name="description" content="Bortle Uno: guías de astronomía amateur en español, catálogo Messier interactivo y cuadernos de observación para llevar al campo.">
 <meta name="robots" content="index, follow">
-<meta name="theme-color" content="#121D2E">
+<meta name="theme-color" content="#1b3624">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Bortle Uno">
 <meta property="og:locale" content="es_ES">
@@ -20,238 +20,222 @@
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://bortleuno.github.io/"}]}]</script>
 <link rel="icon" href="img/icono.png" type="image/png" sizes="512x512">
 <link rel="stylesheet" href="css/estilo.css">
+<link rel="manifest" href="manifest.webmanifest">
 </head>
 <body class="inicio">
 <a class="saltar" href="#contenido">Saltar al contenido</a>
 <header class="cabecera">
-  <div class="contenedor">
-    <a class="marca" href="index.html"><img src="img/simbolo.svg" alt="" width="40" height="40">Bortle Uno</a>
+  <div class="ancho barra">
+    <a class="marca" href="index.html"><img src="img/avatar.png" alt="" width="46" height="46"><span class="logo">Bortle<br>Uno</span></a>
     <nav class="nav" aria-label="Principal">
       <ul>
         <li><a href="cuadernos.html">Libros</a></li>
-        <li><a href="merch.html">Merch</a></li>
+        <li><a href="guias/eclipse-2027-por-provincia.html">Dónde observar</a></li>
         <li><a href="material.html">Material</a></li>
-        <li><a href="catalogo-messier.html">Catálogo Messier</a></li>
+        <li><a href="merch.html">Ropa</a></li>
         <li><a href="guias/index.html">Guías</a></li>
+        <li><a href="catalogo-messier.html">Catálogo Messier</a></li>
         <li><a href="noticias.html">Noticias</a></li>
-        <li><a href="sobre.html">Sobre nosotros</a></li>
       </ul>
     </nav>
+    <div class="acciones">
+      <button type="button" class="boton mini" id="compartir" aria-label="Compartir esta página"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4M5 12v8h14v-8"/></svg><span>Compartir</span></button>
+      <a class="boton mini lleno" href="cuadernos.html">Tienda</a>
+    </div>
   </div>
+  <nav class="ancho movil" aria-label="Secciones">
+    <a href="cuadernos.html">Libros</a>
+    <a href="guias/eclipse-2027-por-provincia.html">Dónde observar</a>
+    <a href="material.html">Material</a>
+    <a href="merch.html">Ropa</a>
+    <a href="guias/index.html">Guías</a>
+    <a href="catalogo-messier.html">Catálogo Messier</a>
+    <a href="noticias.html">Noticias</a>
+  </nav>
 </header>
+<p class="franja-aviso">Eclipse total de Sol: lunes 2 de agosto de 2027. <a href="guias/eclipse-2027-por-provincia.html">Mira cómo se verá en tu provincia</a></p>
 <main id="contenido">
-<section class="heroe">
-  <div class="contenedor">
+<div class="hero">
+  <div class="ancho">
     <div>
-      <p class="sobretitulo">Astronomía amateur en español</p>
-      <h1>Sal a mirar el cielo de 2027</h1>
-      <p class="entradilla">Libros para apuntar lo que ves, guías claras y la agenda del cielo desde España, a simple vista, con prismáticos o con un telescopio pequeño.</p>
+      <p class="sobre">Astronomía amateur · en español</p>
+      <h1>El cielo de 2027, <em>en un solo sitio.</em></h1>
+      <p class="lema">Libros para apuntar lo que ves, el material en el que fijarte y guías para saber dónde y cuándo mirar desde España.</p>
       <div class="botones">
         <a class="boton lleno" href="#libros">Libros</a>
-        <a class="boton" href="#guias">Guías</a>
-        <a class="boton" href="noticias.html">Noticias</a>
-        <a class="boton" href="#gratis">PDF gratis de enero</a>
+        <a class="boton" href="#ropa">Ropa</a>
+        <a class="boton" href="#material">Prismáticos y telescopios</a>
+        <a class="boton" href="#observar">Dónde observar</a>
       </div>
     </div>
-    <div class="pareja">
-      <img src="img/portada-agenda.jpg" width="400" height="600" alt="">
-      <img src="img/portada-messier-peq.jpg" width="373" height="560" alt="">
+    <div class="escena">
+      <img class="foto" src="img/libros-juntos.jpg" width="720" height="720" alt="Los libros «Agenda Astronómica 2027» y «Registro del Catálogo Messier»">
+      <img class="masc" src="img/astronauta.png" alt="Mascota de Bortle Uno">
+      <span class="sello">Nuevo · Agenda 2027</span>
+    </div>
+  </div>
+</div>
+
+<section class="balda" id="libros">
+  <div class="ancho">
+    <div class="cab"><h2>Nuestros libros</h2><a href="cuadernos.html">Ver todo →</a></div>
+    <div class="fila">
+      <a class="producto" href="https://www.amazon.es/dp/B0HX4B383T?tag=bortleuno-21" rel="sponsored noopener"><div class="marco"><span class="chapa roja">Nuevo</span><img src="img/portada-agenda.jpg" alt="Portada de la Agenda Astronómica 2027"></div><b>Agenda Astronómica 2027</b><span class="boton mini lleno">Ver en Amazon</span></a>
+      <a class="producto" href="https://www.amazon.es/dp/B0HW273M4L?tag=bortleuno-21" rel="sponsored noopener"><div class="marco"><img src="img/portada-messier-peq.jpg" alt="Portada del Registro del Catálogo Messier"></div><b>Registro del Catálogo Messier</b><span class="boton mini lleno">Ver en Amazon</span></a>
+      <a class="producto" href="cuadernos.html"><div class="marco caja "><span class="chapa">En preparación</span><em>N.º 02 · Sol</em><strong>Eclipse total</strong></div><b>Cuaderno del Eclipse Total</b><span class="boton mini">Ver los libros</span></a>
+      <a class="producto" href="cuadernos.html"><div class="marco caja salvia"><span class="chapa">En preparación</span><em>N.º 03 · Prismáticos</em><strong>Bitácora</strong></div><b>Bitácora con Prismáticos</b><span class="boton mini">Ver los libros</span></a>
+      <a class="producto" href="cuadernos.html"><div class="marco caja noche"><span class="chapa">En preparación</span><em>N.º 04 · Luna</em><strong>Luna</strong></div><b>Cuaderno de Observación Lunar</b><span class="boton mini">Ver los libros</span></a>
+    </div>
+    <p class="afiliado">Enlaces de afiliado: en calidad de Afiliado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos aplicables.</p>
+  </div>
+</section>
+
+<section class="balda" id="empezar">
+  <div class="ancho">
+    <div class="cab"><h2>¿Empiezas a mirar el cielo?</h2><a href="material.html">Qué comprar →</a></div>
+    <p class="enlaces"><a href="guias/que-se-ve-con-prismaticos.html">Qué se ve con unos prismáticos</a> · <a href="guias/prismaticos-8x42-o-10x50.html">¿8×42 o 10×50?</a> · <a href="guias/escala-bortle.html">Cómo de oscuro es tu cielo</a></p>
+  </div>
+</section>
+
+<section class="balda" id="telescopio">
+  <div class="ancho">
+    <div class="cab"><h2>¿Te han regalado un telescopio?</h2><a href="guias/index.html">Todas las guías →</a></div>
+    <p class="enlaces"><a href="guias/telescopio-de-reyes-primera-noche.html">Qué hacer la primera noche</a> · <a href="guias/empezar-con-telescopio.html">Empezar con un telescopio</a> · <a href="regalar-telescopio.html">En qué fijarse al elegirlo</a></p>
+  </div>
+</section>
+
+<section class="balda" id="ropa">
+  <div class="ancho">
+    <div class="cab"><h2>Ropa y regalos</h2><a href="merch.html">Ver todo →</a></div>
+    <div class="fila">
+      <a class="producto" href="https://www.redbubble.com/es/i/sudadera-capucha/Bortle-1-cielo-oscuro-excelente-insignia-de-Bortle-Uno/187297768/2j5j" target="_blank" rel="noopener"><div class="marco lleno"><img src="img/merch/02_sudadera.webp" width="600" height="600" loading="lazy" alt="Sudadera con capucha negra con el diseño «Insignia Bortle 1» de Bortle Uno."></div><b>Insignia Bortle 1<br><small>Sudadera</small></b><span class="boton mini">Ver en Redbubble</span></a>
+      <a class="producto" href="https://www.redbubble.com/es/i/camiseta/Luz-roja-por-favor-de-Bortle-Uno/187297836/lrcw" target="_blank" rel="noopener"><div class="marco lleno"><img src="img/merch/06_camiseta.webp" width="600" height="600" loading="lazy" alt="Camiseta negra con el diseño «Luz roja, por favor» de Bortle Uno."></div><b>Luz roja, por favor<br><small>Camiseta</small></b><span class="boton mini">Ver en Redbubble</span></a>
+      <a class="producto" href="https://www.redbubble.com/es/i/sudadera-capucha/Eclipse-total-de-Sol-2-de-agosto-de-2027-sur-de-Espa%C3%B1a-de-Bortle-Uno/187297879/2j5j" target="_blank" rel="noopener"><div class="marco lleno"><img src="img/merch/08_sudadera.webp" width="600" height="600" loading="lazy" alt="Sudadera con capucha negra con el diseño «Eclipse total de 2027» de Bortle Uno."></div><b>Eclipse total de 2027<br><small>Sudadera</small></b><span class="boton mini">Ver en Redbubble</span></a>
+      <a class="producto" href="https://www.redbubble.com/es/i/camiseta/Carta-celeste-del-Cat%C3%A1logo-Messier-los-110-objetos-de-Bortle-Uno/187297754/lrcw" target="_blank" rel="noopener"><div class="marco lleno"><img src="img/merch/01_camiseta.webp" width="600" height="600" loading="lazy" alt="Camiseta negra con el diseño «Carta celeste de los 110 Messier» de Bortle Uno."></div><b>Carta celeste Messier<br><small>Camiseta</small></b><span class="boton mini">Ver en Redbubble</span></a>
+      <a class="producto" href="https://www.redbubble.com/es/i/sudadera-capucha/Escala-de-Bortle-del-cielo-oscuro-al-centro-de-ciudad-de-Bortle-Uno/187297789/2j5j" target="_blank" rel="noopener"><div class="marco lleno"><img src="img/merch/03_sudadera.webp" width="600" height="600" loading="lazy" alt="Sudadera con capucha negra con el diseño «Escala de Bortle» de Bortle Uno."></div><b>Escala de Bortle<br><small>Sudadera</small></b><span class="boton mini">Ver en Redbubble</span></a>
+      <a class="producto" href="https://www.redbubble.com/es/i/camiseta/Mejor-con-luna-nueva-noches-de-cielo-profundo-de-Bortle-Uno/187297905/lrcw" target="_blank" rel="noopener"><div class="marco lleno"><img src="img/merch/10_camiseta.webp" width="600" height="600" loading="lazy" alt="Camiseta negra con el diseño «Mejor con Luna nueva» de Bortle Uno."></div><b>Mejor con Luna nueva<br><small>Camiseta</small></b><span class="boton mini">Ver en Redbubble</span></a>
     </div>
   </div>
 </section>
 
-<section class="seccion banda" id="libros" aria-labelledby="t-cuadernos">
-  <div class="contenedor">
-    <h2 id="t-cuadernos">Nuestros libros</h2>
-    <p class="afiliado">En calidad de Afiliado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos aplicables.</p>
-    <ul class="libros">
-      <li class="libro-card">
-        <img src="img/portada-agenda.jpg" width="400" height="600" loading="lazy" alt="Cubierta de «Agenda Astronómica 2027 para España», de Bortle Uno.">
-        <p class="num">Agenda · 2027</p>
-        <h3><a href="agenda-2027.html">Agenda Astronómica 2027 para España</a></h3>
+<section class="balda" id="material">
+  <div class="ancho">
+    <div class="cab"><h2>Prismáticos y telescopios</h2><a href="material.html">Ver el material →</a></div>
+    <div class="fila">
+      <a class="producto" href="https://www.amazon.es/s?k=prism%C3%A1ticos+10x50&amp;tag=bortleuno-21" rel="sponsored noopener"><div class="marco caja "><em>Para empezar</em><strong>10×50</strong></div><b>Prismáticos 10×50</b><span class="boton mini">Buscar en Amazon</span></a>
+      <a class="producto" href="https://www.amazon.es/s?k=prism%C3%A1ticos+8x42&amp;tag=bortleuno-21" rel="sponsored noopener"><div class="marco caja salvia"><em>Más ligeros</em><strong>8×42</strong></div><b>Prismáticos 8×42</b><span class="boton mini">Buscar en Amazon</span></a>
+      <a class="producto" href="https://www.amazon.es/s?k=tripode+camara&amp;tag=bortleuno-21" rel="sponsored noopener"><div class="marco caja noche"><em>Sin vibraciones</em><strong>Trípode</strong></div><b>Trípode</b><span class="boton mini">Buscar en Amazon</span></a>
+      <a class="producto" href="https://www.amazon.es/s?k=planisferio+celeste&amp;tag=bortleuno-21" rel="sponsored noopener"><div class="marco caja salvia"><em>Constelaciones</em><strong>Planisferio</strong></div><b>Planisferio celeste</b><span class="boton mini">Buscar en Amazon</span></a>
+      <a class="producto" href="https://www.amazon.es/s?k=linterna+luz+roja&amp;tag=bortleuno-21" rel="sponsored noopener"><div class="marco caja "><em>De noche</em><strong>Luz roja</strong></div><b>Linterna de luz roja</b><span class="boton mini">Buscar en Amazon</span></a>
+      <a class="producto" href="https://www.amazon.es/s?k=telescopio+dobson+150mm&amp;tag=bortleuno-21" rel="sponsored noopener"><div class="marco caja noche"><em>Telescopio</em><strong>Dobson</strong></div><b>Dobson de 150 mm</b><span class="boton mini">Buscar en Amazon</span></a>
+    </div>
+    <p class="afiliado">Enlaces de afiliado: en calidad de Afiliado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos aplicables.</p>
+  </div>
+</section>
+
+<div class="ancho accesos">
+  <a class="acceso" href="cuadernos.html"><i aria-hidden="true">📚</i><b>Libros</b><span>Agenda y cuadernos de observación</span></a>
+  <a class="acceso" href="guias/eclipse-2027-por-provincia.html"><i aria-hidden="true">📍</i><b>Dónde observar</b><span>El eclipse, provincia a provincia</span></a>
+  <a class="acceso" href="material.html"><i aria-hidden="true">🔭</i><b>Material</b><span>En qué fijarte antes de comprar</span></a>
+  <a class="acceso" href="guias/index.html"><i aria-hidden="true">🌙</i><b>Guías</b><span>Para empezar desde cero</span></a>
+</div>
+
+<section class="bloque">
+  <div class="ancho">
+    <div class="panel salvia test">
+      <div>
+        <p class="sobre">Gratis · 110 objetos</p>
+        <h2>¿Qué Messier toca hoy?</h2>
+        <p>Filtra el catálogo por tipo y estación, o busca por número, nombre o constelación. Sin registrarte y sin cookies.</p>
+      </div>
+      <a class="boton lleno" href="catalogo-messier.html">Abrir el catálogo</a>
+    </div>
+  </div>
+</section>
+
+<section class="bloque" id="regalos">
+  <div class="ancho">
+    <div class="panel vainilla">
+      <div>
+        <p class="sobre">Regalos de Reyes</p>
+        <h2>Regalos de astronomía que aciertan</h2>
+        <p>Para quien mira el cielo, o quiere empezar.</p>
+      </div>
+      <ul>
+        <li><strong>Para niños:</strong> <a href="regalos-astronomia-ninos.html">planisferio, linterna roja y prismáticos</a>.</li>
+        <li><strong>Para empezar sin saber nada:</strong> <a href="regalar-prismaticos.html">unos prismáticos</a>.</li>
+        <li><strong>Para quien quiere más:</strong> <a href="regalar-telescopio.html">un telescopio, y en qué fijarse</a>.</li>
+        <li><strong>Para quien ya observa:</strong> <a href="cuaderno-messier.html">el Registro del Catálogo Messier</a>.</li>
+        <li><strong>Para no perderse nada:</strong> <a href="agenda-2027.html">la Agenda Astronómica 2027</a>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="bloque">
+  <div class="ancho">
+    <div class="panel verde">
+      <div>
+        <p class="sobre">El libro</p>
+        <h2>Agenda Astronómica 2027 para España</h2>
         <p>El cielo del año mes a mes y semana a semana, con el eclipse total del 2 de agosto.</p>
-        <a class="boton lleno" href="https://www.amazon.es/dp/B0HX4B383T?tag=bortleuno-21" rel="sponsored noopener">Comprar en Amazon</a>
-      </li>
-      <li class="libro-card">
-        <img src="img/portada-messier-peq.jpg" width="373" height="560" loading="lazy" alt="Cubierta del «Registro del Catálogo Messier», de Bortle Uno.">
-        <p class="num">N.º 01 · Cielo profundo</p>
-        <h3><a href="cuaderno-messier.html">Registro del Catálogo Messier</a></h3>
-        <p>Los 110 objetos, con ficha de datos, boceto al ocular y guía práctica.</p>
-        <a class="boton lleno" href="https://www.amazon.es/dp/B0HW273M4L?tag=bortleuno-21" rel="sponsored noopener">Comprar en Amazon</a>
-      </li>
-    </ul>
-    <h3 class="proximos">En preparación</h3>
-    <ul class="rejilla franja">
-      <li class="tarjeta">
-        <p class="num">N.º 02 · Sol</p>
-        <p class="h3">Cuaderno del Eclipse Total</p>
-        <p>Guía y diario del 2 de agosto de 2027 desde España.</p>
-      </li>
-      <li class="tarjeta">
-        <p class="num">N.º 03 · Prismáticos</p>
-        <p class="h3">Bitácora de Observación con Prismáticos</p>
-        <p>Guía práctica y fichas de registro para el cielo nocturno.</p>
-      </li>
-      <li class="tarjeta">
-        <p class="num">N.º 04 · Luna</p>
-        <p class="h3">Cuaderno de Observación Lunar</p>
-        <p>La Luna noche a noche, con fichas de registro.</p>
-      </li>
-    </ul>
-  </div>
-</section>
-
-<section class="seccion" aria-labelledby="t-merch">
-  <div class="contenedor">
-    <h2 id="t-merch">Merch</h2>
-    <ul class="prendas">
-      <li class="prenda"><img src="img/merch/02_sudadera.webp" width="600" height="600" loading="lazy" alt="Sudadera con capucha negra con el diseño «Insignia Bortle 1» de Bortle Uno."><p class="tipo">Sudadera con capucha</p><h3 class="h3">Insignia Bortle 1</h3></li>
-      <li class="prenda"><img src="img/merch/06_camiseta.webp" width="600" height="600" loading="lazy" alt="Camiseta negra con el diseño «Luz roja, por favor» de Bortle Uno."><p class="tipo">Camiseta</p><h3 class="h3">Luz roja, por favor</h3></li>
-      <li class="prenda"><img src="img/merch/08_sudadera.webp" width="600" height="600" loading="lazy" alt="Sudadera con capucha negra con el diseño «Eclipse total de 2027» de Bortle Uno."><p class="tipo">Sudadera con capucha</p><h3 class="h3">Eclipse total de 2027</h3></li>
-      <li class="prenda"><img src="img/merch/01_camiseta.webp" width="600" height="600" loading="lazy" alt="Camiseta negra con el diseño «Carta celeste de los 110 Messier» de Bortle Uno."><p class="tipo">Camiseta</p><h3 class="h3">Carta celeste de los 110 Messier</h3></li>
-    </ul>
-    <div class="botones"><a class="boton" href="merch.html">Ver camisetas y sudaderas</a><a class="boton" href="material.html">Material para observar</a></div>
-    <p class="suave">Síguenos en <a href="https://www.instagram.com/bortleuno/" target="_blank" rel="noopener">Instagram</a> y <a href="https://www.tiktok.com/@bortleuno" target="_blank" rel="noopener">TikTok</a>: @bortleuno.</p>
-  </div>
-</section>
-
-<section class="seccion" aria-labelledby="t-reyes">
-  <div class="contenedor">
-    <h2 id="t-reyes">Ideas para Reyes</h2>
-    <p><a href="guias/telescopio-de-reyes-primera-noche.html">¿Ya te han regalado un telescopio? Qué hacer la primera noche</a> · <a href="guias/empezar-con-telescopio.html">Empezar con un telescopio</a> · <a href="guias/prismaticos-8x42-o-10x50.html">¿Prismáticos 8×42 o 10×50?</a></p>
-    <ul class="rejilla franja">
-      <li class="tarjeta">
-        <p class="num">Niños</p>
-        <h3><a href="regalos-astronomia-ninos.html">Regalos de astronomía para niños</a></h3>
-        <p>Planisferio, linterna roja, prismáticos y seguridad.</p>
-      </li>
-      <li class="tarjeta">
-        <p class="num">Prismáticos</p>
-        <h3><a href="regalar-prismaticos.html">Prismáticos para regalar</a></h3>
-        <p>De 8×42 a 15×70, y cuándo hace falta trípode.</p>
-      </li>
-      <li class="tarjeta">
-        <p class="num">Telescopios</p>
-        <h3><a href="regalar-telescopio.html">Telescopios para regalar</a></h3>
-        <p>La apertura importa más que los aumentos.</p>
-      </li>
-    </ul>
-  </div>
-</section>
-
-<section class="seccion" aria-labelledby="t-eclipse">
-  <div class="contenedor">
-    <div class="eclipse">
-      <p class="sobretitulo">Lunes 2 de agosto de 2027</p>
-      <h2 id="t-eclipse">Eclipse total de Sol en España</h2>
-      <p>Según el IGN, se verá total en casi toda la provincia de Cádiz, gran parte de la de Málaga, las zonas más meridionales de Granada y Almería, Ceuta y Melilla. Fuera de esa franja se verá parcial.</p>
-      <p><strong>No mires al Sol sin protección homologada (ISO 12312-2).</strong> La única excepción es la totalidad, dentro de la franja.</p>
-      <div class="botones">
-        <a class="boton lleno" href="guias/eclipse-total-2027-espana.html">Dónde verlo y cómo mirarlo</a>
-        <a class="boton" href="material.html">Gafas y prismáticos</a>
+        <div class="botones"><a class="boton" href="agenda-2027.html">Ver el libro</a></div>
       </div>
-    </div>
-    <p><a href="guias/donde-se-vera-mejor-eclipse-2027.html">Dónde se verá mejor</a> · <a href="guias/eclipse-2027-por-provincia.html">Tu provincia</a> · <a href="guias/eclipse-2027-con-ninos.html">Con niños</a></p>
-  </div>
-</section>
-
-<section class="seccion" id="guias" aria-labelledby="t-guias">
-  <div class="contenedor">
-    <h2 id="t-guias">Guías para empezar</h2>
-    <ul class="rejilla franja">
-      <li class="tarjeta">
-        <p class="num">Guía 1</p>
-        <h3><a href="guias/escala-bortle.html">La escala de Bortle y cómo saber la de tu cielo</a></h3>
-        <p>Las nueve clases, qué se ve en cada una y tres formas de medir tu lugar de observación.</p>
-      </li>
-      <li class="tarjeta">
-        <p class="num">Guía 2</p>
-        <h3><a href="guias/empezar-catalogo-messier.html">Cómo empezar con el catálogo Messier</a></h3>
-        <p>De dónde salen los 110 objetos, por cuáles empezar en cada estación y cómo apuntarlos.</p>
-      </li>
-      <li class="tarjeta">
-        <p class="num">Guía 3</p>
-        <h3><a href="guias/que-se-ve-con-prismaticos.html">Qué se ve con unos prismáticos</a></h3>
-        <p>Qué significan los números, qué objetos están a su alcance y qué no hay que esperar.</p>
-      </li>
-      <li class="tarjeta">
-        <p class="num">Guía 4</p>
-        <h3><a href="guias/eclipse-total-2027-espana.html">Eclipse total de Sol del 2 de agosto de 2027 en España</a></h3>
-        <p>Qué es, dónde habrá totalidad, a qué hora y cómo mirarlo sin dañarte la vista.</p>
-      </li>
-      <li class="tarjeta">
-        <p class="num">Guía 5</p>
-        <h3><a href="guias/cuadrantidas-2027.html">Cuadrántidas 2027: cuándo y cómo verlas desde España</a></h3>
-        <p>Máximo el 4 de enero hacia las 04:25, con Luna casi nueva, y cómo prepararte.</p>
-      </li>
-      <li class="tarjeta">
-        <p class="num">Guía 6</p>
-        <h3><a href="guias/eclipse-anular-6-febrero-2027.html">Eclipse anular del 6 de febrero de 2027</a></h3>
-        <p>Es anular en el hemisferio sur, no en Europa. Qué está comprobado y qué no.</p>
-      </li>
-      <li class="tarjeta">
-        <p class="num">Guía 7</p>
-        <h3><a href="guias/nebulosa-de-orion-m42.html">Nebulosa de Orión (M42): dónde está y cómo verla</a></h3>
-        <p>Cómo encontrarla bajo el Cinturón y qué se ve con cada instrumento.</p>
-      </li>
-      <li class="tarjeta">
-        <p class="num">Guía 8</p>
-        <h3><a href="guias/pleyades-m45.html">Las Pléyades (M45): dónde están y cómo verlas</a></h3>
-        <p>El cúmulo más fácil de reconocer a simple vista y a qué hora cruza el sur.</p>
-      </li>
-      <li class="tarjeta">
-        <p class="num">Guía 9</p>
-        <h3><a href="guias/cielo-enero-2027.html">Qué ver en el cielo en enero de 2027 desde España</a></h3>
-        <p>Luna, Cuadrántidas, planetas y cinco objetos para empezar el año.</p>
-      </li>
-    </ul>
-  </div>
-</section>
-
-<section class="seccion" id="gratis" aria-label="Imprimible del mes y newsletter">
-  <div class="contenedor duo">
-<div class="suscribe">
-  <div>
-    <h2 class="suscribe-t">El cielo de enero, para imprimir</h2>
-    <p>Calendario con las fases de la Luna y los fenómenos del mes, cinco objetos para ver a simple vista o con prismáticos y una ficha para apuntar tus noches. Dos páginas A4 en blanco y negro, en horas peninsulares. PDF generado con IA y revisado. Gratis al suscribirte a la newsletter: llega en el correo de bienvenida.</p>
-  </div>
-  <a class="boton lleno" href="https://bortleuno.substack.com" target="_blank" rel="noopener">Suscríbete y recíbelo</a>
-</div>
-<div class="suscribe">
-  <div>
-    <h2 class="suscribe-t">Suscríbete a la newsletter de Bortle Uno</h2>
-    <p>Recibe El cielo de la semana: qué ver desde España, noticias del espacio con fuente y un consejo de observación, cada domingo. Gratis.</p>
-    <p><strong>4 noches gratis para mirar el cielo en familia.</strong> Apúntate al boletín de los domingos, gratis, y en el correo de bienvenida recibirás una muestra de «30 noches bajo las estrellas» para imprimir en casa.</p>
-  </div>
-  <a class="boton lleno" href="https://bortleuno.substack.com" target="_blank" rel="noopener">Suscríbete gratis</a>
-</div>
-  </div>
-</section>
-
-<section class="seccion" aria-labelledby="t-catalogo">
-  <div class="contenedor estrecho">
-    <h2 id="t-catalogo">El catálogo Messier, para consultar</h2>
-    <p>Los 110 objetos en una tabla que puedes filtrar por tipo y por estación, o buscar por número, nombre o constelación. Sin registrarte y sin cookies.</p>
-    <div class="botones">
-      <a class="boton" href="catalogo-messier.html#invierno">Objetos de invierno</a>
-      <a class="boton" href="catalogo-messier.html">Todo el catálogo</a>
+      <img class="f" src="img/portada-agenda.jpg" width="600" height="900" loading="lazy" alt="Portada de la Agenda Astronómica 2027">
     </div>
   </div>
 </section>
 
-<section class="seccion">
-  <div class="contenedor estrecho">
-    <p class="adorno" aria-hidden="true"><span>◆</span></p>
-    <h2>Qué es Bortle Uno</h2>
-    <p>La escala de Bortle ordena los cielos nocturnos en nueve clases, de la 9 (el centro de una gran ciudad) a la 1 (el cielo más oscuro que se puede encontrar). El nombre de la marca apunta a esa clase 1: el cielo al que todos querríamos llegar alguna vez.</p>
-    <p>Mientras tanto, se observa desde donde se puede. Aquí encontrarás guías para sacar partido al cielo que tienes y cuadernos para dejar constancia de lo que ves, porque una observación apuntada se recuerda y se puede comparar con la siguiente.</p>
-    <p><a href="guias/escala-bortle.html">Cómo saber qué clase de Bortle tiene tu cielo</a></p>
+<section class="bloque" id="observar">
+  <div class="ancho">
+    <div class="cab"><div><p class="sobre">Lunes 2 de agosto de 2027</p><h2>Dónde observar</h2></div><a href="guias/eclipse-2027-por-provincia.html">Todas las provincias →</a></div>
+    <div class="sitios">
+      <a class="sitio" href="guias/eclipse-2027-en-cadiz.html"><small>Eclipse del 2 de agosto de 2027</small><b>Cádiz</b><span>Totalidad en casi toda la provincia, según el IGN.</span></a>
+      <a class="sitio" href="guias/eclipse-2027-en-malaga.html"><small>Eclipse del 2 de agosto de 2027</small><b>Málaga</b><span>Totalidad en gran parte de la provincia.</span></a>
+      <a class="sitio" href="guias/eclipse-2027-en-granada.html"><small>Eclipse del 2 de agosto de 2027</small><b>Granada</b><span>Totalidad en la zona más meridional.</span></a>
+      <a class="sitio" href="guias/eclipse-2027-en-almeria.html"><small>Eclipse del 2 de agosto de 2027</small><b>Almería</b><span>Totalidad en la zona más meridional.</span></a>
+      <a class="sitio" href="guias/eclipse-2027-en-ceuta.html"><small>Eclipse del 2 de agosto de 2027</small><b>Ceuta</b><span>Dentro de la franja de totalidad.</span></a>
+      <a class="sitio" href="guias/eclipse-2027-en-melilla.html"><small>Eclipse del 2 de agosto de 2027</small><b>Melilla</b><span>Dentro de la franja de totalidad.</span></a>
+    </div>
+    <p class="afiliado"><strong>No mires al Sol sin protección homologada (ISO 12312-2).</strong> La única excepción es la totalidad, dentro de la franja. <a href="guias/donde-se-vera-mejor-eclipse-2027.html">Dónde se verá mejor</a> · <a href="guias/eclipse-2027-con-ninos.html">Con niños</a></p>
+  </div>
+</section>
+
+<section class="bloque" id="guias">
+  <div class="ancho">
+    <div class="cab"><div><p class="sobre">Guías</p><h2>Aprende a mirar el cielo</h2></div><a href="guias/index.html">Ver todas →</a></div>
+    <div class="guias">
+      <a class="guia " href="guias/escala-bortle.html"><span>Para empezar</span><b>La escala de Bortle</b><p>Las nueve clases de cielo y cómo saber la tuya.</p><i>Leer la guía →</i></a>
+      <a class="guia salvia" href="guias/empezar-catalogo-messier.html"><span>Cielo profundo</span><b>Empezar con el catálogo Messier</b><p>Por cuáles empezar en cada estación y cómo apuntarlos.</p><i>Leer la guía →</i></a>
+      <a class="guia verde" href="guias/que-se-ve-con-prismaticos.html"><span>Prismáticos</span><b>Qué se ve con prismáticos</b><p>Qué significan los números y qué objetos están a su alcance.</p><i>Leer la guía →</i></a>
+      <a class="guia rojo" href="guias/eclipse-total-2027-espana.html"><span>Eclipse</span><b>Eclipse total de 2027</b><p>Dónde habrá totalidad, a qué hora y cómo mirarlo sin dañarte la vista.</p><i>Leer la guía →</i></a>
+      <a class="guia " href="guias/cuadrantidas-2027.html"><span>4 de enero</span><b>Cuadrántidas 2027</b><p>Máximo hacia las 04:25, con Luna casi nueva.</p><i>Leer la guía →</i></a>
+      <a class="guia salvia" href="guias/eclipse-anular-6-febrero-2027.html"><span>Febrero</span><b>Eclipse anular del 6 de febrero</b><p>Es anular en el hemisferio sur, no en Europa.</p><i>Leer la guía →</i></a>
+      <a class="guia verde" href="guias/nebulosa-de-orion-m42.html"><span>Invierno</span><b>Nebulosa de Orión (M42)</b><p>Cómo encontrarla bajo el Cinturón.</p><i>Leer la guía →</i></a>
+      <a class="guia rojo" href="guias/pleyades-m45.html"><span>A simple vista</span><b>Las Pléyades (M45)</b><p>El cúmulo más fácil de reconocer.</p><i>Leer la guía →</i></a>
+      <a class="guia " href="guias/cielo-enero-2027.html"><span>Enero 2027</span><b>El cielo de enero</b><p>Luna, Cuadrántidas, planetas y cinco objetos.</p><i>Leer la guía →</i></a>
+    </div>
+  </div>
+</section>
+
+<section class="bloque" id="gratis">
+  <div class="ancho">
+    <div class="panel vainilla">
+      <div>
+        <p class="sobre">Gratis</p>
+        <h2>El cielo de enero, para imprimir</h2>
+        <p>Calendario con las fases de la Luna y los fenómenos del mes, cinco objetos para ver a simple vista o con prismáticos y una ficha para apuntar tus noches. Dos páginas A4 en blanco y negro, en horas peninsulares. PDF generado con IA y revisado. Gratis al suscribirte a la newsletter: llega en el correo de bienvenida.</p>
+        <div class="botones"><a class="boton lleno" href="https://bortleuno.substack.com" target="_blank" rel="noopener">Suscríbete y recíbelo</a></div>
+      </div>
+      <div><p><strong>4 noches gratis para mirar el cielo en familia.</strong> Apúntate al boletín de los domingos, gratis, y en el correo de bienvenida recibirás una muestra de «30 noches bajo las estrellas» para imprimir en casa.</p></div>
+    </div>
   </div>
 </section>
 </main>
 <section class="suscripcion" aria-label="Newsletter">
-  <div class="contenedor">
+  <div class="ancho">
   <div class="suscribe">
+    <img src="img/astronauta.png" alt="" width="84" height="84" loading="lazy">
     <div>
       <h2 class="suscribe-t">Suscríbete a la newsletter de Bortle Uno</h2>
       <p>Recibe El cielo de la semana: qué ver desde España, noticias del espacio con fuente y un consejo de observación, cada domingo. Gratis.</p>
@@ -261,32 +245,41 @@
   </div>
 </section>
 <footer class="pie">
-  <div class="contenedor">
-    <div>
-      <p class="marca-pie">Bortle Uno</p>
-      <p>Cuadernos y guías para mirar el cielo. Los datos llevan su fuente.</p>
-      <p>En calidad de Afiliado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos aplicables.</p>
-      <p>Contacto: <a href="mailto:soporte.bortleuno@gmail.com">soporte.bortleuno@gmail.com</a></p>
-      <p>Este sitio no usa cookies, ni analítica, ni recursos de terceros. La newsletter se gestiona aparte, en Substack.</p>
+  <div class="ancho">
+    <div class="cols">
+      <div>
+        <span class="logo">Bortle<br>Uno</span>
+        <p>Cuadernos y guías para mirar el cielo. Los datos llevan su fuente.</p>
+        <p>Este sitio no usa cookies, ni analítica, ni recursos de terceros. La newsletter se gestiona aparte, en Substack.</p>
+      </div>
+      <nav aria-label="Tienda">
+        <h4>Tienda</h4>
+        <a href="cuadernos.html">Libros</a>
+        <a href="merch.html">Ropa y regalos</a>
+        <a href="material.html">Material para observar</a>
+        <a href="regalos-astronomia-ninos.html">Regalos para niños</a>
+      </nav>
+      <nav aria-label="Contenido">
+        <h4>Para mirar</h4>
+        <a href="guias/index.html">Guías</a>
+        <a href="guias/eclipse-2027-por-provincia.html">Dónde observar</a>
+        <a href="catalogo-messier.html">Catálogo Messier</a>
+        <a href="noticias.html">Noticias</a>
+      </nav>
+      <nav aria-label="Bortle Uno">
+        <h4>Bortle Uno</h4>
+        <a href="sobre.html">Sobre nosotros</a>
+        <a href="https://bortleuno.substack.com" target="_blank" rel="noopener">Newsletter</a>
+        <a href="https://www.instagram.com/bortleuno/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.tiktok.com/@bortleuno" target="_blank" rel="noopener">TikTok</a>
+        <a href="mailto:soporte.bortleuno@gmail.com">soporte.bortleuno@gmail.com</a>
+      </nav>
     </div>
-    <nav aria-label="Pie de página">
-      <ul>
-        <li><a href="cuadernos.html">Libros</a></li>
-        <li><a href="catalogo-messier.html">Catálogo Messier</a></li>
-        <li><a href="guias/index.html">Guías</a></li>
-        <li><a href="noticias.html">Noticias</a></li>
-        <li><a href="material.html">Material para observar</a></li>
-        <li><a href="merch.html">Merch</a></li>
-        <li><a href="https://www.instagram.com/bortleuno/" target="_blank" rel="noopener">Instagram</a></li>
-        <li><a href="https://www.tiktok.com/@bortleuno" target="_blank" rel="noopener">TikTok</a></li>
-        <li><a href="sobre.html">Sobre nosotros</a></li>
-        <li><a href="https://bortleuno.substack.com" target="_blank" rel="noopener">Newsletter</a></li>
-        <li><a href="aviso-legal.html">Privacidad y cookies</a></li>
-      </ul>
-    </nav>
+    <p class="legal">En calidad de Afiliado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos aplicables. <a href="aviso-legal.html">Privacidad y cookies</a></p>
   </div>
 </footer>
 
 <script src="js/astronauta.js" defer></script>
+<script src="js/cabecera.js" defer></script>
 </body>
 </html>
