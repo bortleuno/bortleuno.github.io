@@ -1,1 +1,1 @@
-{"name": "Bortle Uno", "short_name": "Bortle Uno", "lang": "es", "start_url": "./index.html", "scope": "./", "display": "standalone", "background_color": "#fbfcee", "theme_color": "#1b3624", "icons": [{"src": "img/icono.png", "sizes": "512x512", "type": "image/png"}]}
+{"name": "Bortle Uno", "short_name": "Bortle Uno", "lang": "es", "start_url": "./index.html", "scope": "./", "display": "standalone", "background_color": "#121D2E", "theme_color": "#121D2E", "icons": [{"src": "img/icono.png", "sizes": "512x512", "type": "image/png"}]}
