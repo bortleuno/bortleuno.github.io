@@ -374,3 +374,4 @@ thead th, .nt-fecha { background: var(--honda); color: var(--oro); }
 .svg-fondo { fill: var(--honda); }
 @media print { body { background: #fff; color: #000; } h1, h2, h3, a, strong, thead th, tbody th { color: #000 !important; } }
 .tarjeta.proximo img { width: 100%; aspect-ratio: 1; object-fit: contain; background: var(--texto); border-radius: 18px; padding: 14px; margin-bottom: 14px; }
+.marco .chapa ~ img { top: 30px; height: calc(100% - 36px); }
