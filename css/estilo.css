@@ -381,3 +381,5 @@ thead th, .nt-fecha { background: var(--honda); color: var(--oro); }
 .articulo .fotos figcaption { font-size: .75rem; margin-top: 6px; }
 .articulo ul li.con-foto { display: flex; gap: 14px; align-items: center; list-style: none; margin-left: -22px; }
 .con-foto img { width: 72px; height: 72px; border-radius: 14px; flex: none; }
+.articulo .prendas.mat { grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr)); }
+.prendas.mat .boton { margin-top: 10px; width: 100%; }
